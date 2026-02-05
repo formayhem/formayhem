@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I’m Nsajigwa Atupele 👋
 
-<!--
-**formayhem/formayhem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Systems Developer**
 
-Here are some ideas to get you started:
+I build clean, reliable mobile and web applications with a strong focus on
+performance, maintainability, and real-world impact.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠 Tech I Work With
+- **Mobile:** Flutter, Dart  
+- **Web:** Angular, TypeScript  
+- **Backend:** Spring Boot, NestJS, Django REST  
+- **Databases:** PostgreSQL, MySQL, MongoDB  
+- **Platforms:** DHIS2, Firebase
+
+---
+
+### 💼 What I Do
+- Build scalable mobile & web systems  
+- Integrate national health platforms (DHIS2)  
+- Design clean architectures & reusable components  
+- Turn complex requirements into simple solutions
+
+---
+
+📍 Dar es Salaam, Tanzania  
+📧 **Email:** nsajimwakibete@gmail.com  
