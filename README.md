@@ -1,4 +1,4 @@
-# Hi, I’m Nsajigwa Atupele 👋
+# Hi, I’m Nsajigwa Mwakibete 👋
 
 **Systems Developer**
 
@@ -8,7 +8,7 @@ performance, maintainability, and real-world impact.
 ---
 
 ### 🛠 Tech I Work With
-- **Mobile:** Flutter, Dart  
+- **Mobile:** Flutter, React, Dart  
 - **Web:** Angular, TypeScript  
 - **Backend:** Spring Boot, NestJS, Django REST  
 - **Databases:** PostgreSQL, MySQL, MongoDB  
